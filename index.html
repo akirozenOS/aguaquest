@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tratamento de Água · Apresentação</title>
+<link rel="stylesheet" href="slides.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <linearGradient id="vidroG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#a9dcf7"/></linearGradient>
+  <linearGradient id="aguaG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9fe0ff"/><stop offset="1" stop-color="#2a86d0"/></linearGradient>
+</defs></svg>
+<div class="bg"></div><div id="bolhas"></div>
+<div id="barra"><i id="prog"></i></div>
+<div id="stage">
+
+<section class="slide capa">
+  <div>
+    <h1>Tratamento de água</h1>
+    <p class="lead">O caminho da água, da captação até a torneira, e um jogo para aprender cada etapa.</p>
+    <div class="nomes"><span>Jonathan</span><span>Maria</span><span>Pedro</span><span>Kevin</span><span>Lucas</span></div>
+    <p class="turma">Ecologia · [turma]</p>
+    <p class="teclas"><kbd>&larr;</kbd><kbd>&rarr;</kbd> navegar <kbd>F</kbd> tela cheia <kbd>M</kbd> música <kbd>O</kbd> visão geral</p>
+  </div>
+  <div class="palco"><i class="onda"></i><i class="onda"></i><i class="onda"></i>
+  <svg class="gota" viewBox="0 0 200 260" aria-hidden="true">
+    <defs><radialGradient id="g1" cx=".35" cy=".4" r=".8"><stop offset="0" stop-color="#d9f6ff"/><stop offset=".45" stop-color="#52b9ee"/><stop offset="1" stop-color="#1565b8"/></radialGradient></defs>
+    <path d="M100 8C100 8 22 112 22 168a78 78 0 0 0 156 0C178 112 100 8 100 8Z" fill="url(#g1)" stroke="#fff" stroke-width="4"/>
+    <ellipse cx="68" cy="156" rx="14" ry="38" fill="#fff" opacity=".7" transform="rotate(14 68 156)"/>
+    <ellipse cx="122" cy="214" rx="26" ry="8" fill="#fff" opacity=".3"/>
+  </svg></div>
+</section>
+
+<section class="slide">
+  <h2>O que vamos mostrar</h2>
+  <div class="pilha">
+    <div class="vidro linha"><span class="orb">1</span><div><h3>Conceito e captação</h3><p>Jonathan</p></div></div>
+    <div class="vidro linha"><span class="orb">2</span><div><h3>A ETA e a distribuição</h3><p>Maria</p></div></div>
+    <div class="vidro linha"><span class="orb">3</span><div><h3>Etapas e produtos químicos</h3><p>Pedro</p></div></div>
+    <div class="vidro linha"><span class="orb">4</span><div><h3>Doenças e desafios</h3><p>Kevin</p></div></div>
+    <div class="vidro linha"><span class="orb verde">5</span><div><h3>Jogo interativo: AguaQuest</h3><p>Lucas</p></div></div>
+  </div>
+</section>
+
+<section class="slide">
+  <span class="quem">Parte 1 · Jonathan</span>
+  <h2>Por que tratar a água?</h2>
+  <div class="dupla">
+    <div>
+      <p class="lead" style="font-size:25px">A água da natureza raramente chega pronta para beber: pode carregar sujeira, produtos químicos e microrganismos. Tratar é transformar essa água bruta em água potável, dentro do padrão de potabilidade do Ministério da Saúde.</p>
+      <p style="margin-top:14px">E o acesso ainda não é para todos.</p>
+    </div>
+    <div class="pilha">
+      <div class="vidro stat"><span class="num"><b class="cnt" data-to="33" data-d="0">33</b> milhões</span><p>de brasileiros sem acesso à água tratada, em 2024.</p></div>
+      <div class="vidro stat"><span class="num"><b class="cnt" data-to="39.5" data-d="1">39,5</b>%</span><p>da água tratada se perde antes de chegar às torneiras.</p></div>
+      <div class="vidro stat"><span class="num"><b class="cnt" data-to="99" data-d="0">99</b>% até 2033</span><p>é a meta do Marco Legal do Saneamento (Lei 14.026/2020).</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="slide">
+  <span class="quem">Parte 1 · Jonathan</span>
+  <h2>Mananciais: de onde vem a água</h2>
+  <p class="lead" style="font-size:23px">Manancial é qualquer corpo de água, superficial ou subterrâneo, usado para abastecimento.</p>
+  <div class="grid" style="--n:2">
+    <div class="card"><h3>Superficial</h3><p>Rios, lagos, represas e nascentes. Fica exposta à poluição e muda com as chuvas, por isso costuma exigir tratamento mais completo.</p></div>
+    <div class="card"><h3>Subterrânea</h3><p>Captada em poços. É filtrada naturalmente pelo solo, mas pode ser contaminada por fossas e esgoto.</p></div>
+  </div>
+  <div class="vidro"><h3>Como se escolhe o manancial</h3><span class="chip">quantidade e qualidade adequadas o ano todo</span><span class="chip">perto de onde a água será consumida</span><span class="chip">local favorável à obra de captação</span></div>
+</section>
+
+<section class="slide">
+  <span class="quem">Parte 1 · Jonathan</span>
+  <h2>Da captação até a ETA</h2>
+  <div class="pilha" style="grid-template-columns:1fr 1fr;gap:14px 22px">
+    <div class="vidro linha"><span class="orb">1</span><div><h3>Barragem ou represa</h3><p>Regulariza a vazão e eleva o nível da água.</p></div></div>
+    <div class="vidro linha"><span class="orb">2</span><div><h3>Tomada de água</h3><p>Entrada da água, com grade que barra o material grosso.</p></div></div>
+    <div class="vidro linha"><span class="orb">3</span><div><h3>Desarenador</h3><p>Deixa a areia assentar antes do bombeamento.</p></div></div>
+    <div class="vidro linha"><span class="orb">4</span><div><h3>Estação elevatória</h3><p>Bombas empurram a água quando não dá para ir por gravidade.</p></div></div>
+    <div class="vidro linha"><span class="orb">5</span><div><h3>Adutora</h3><p>Tubulação que leva a água bruta até a ETA.</p></div></div>
+    <div class="vidro linha"><span class="orb laranja">!</span><div><h3>Outorga</h3><p>Para captar água, é preciso autorização do poder público.</p></div></div>
+  </div>
+</section>
+
+<section class="slide">
+  <span class="quem">Parte 2 · Maria</span>
+  <h2>Onde a ETA é construída</h2>
+  <div class="grid" style="--n:3">
+    <div class="card"><h3>Perto de bons mananciais</h3><p>Avalia-se cor, turbidez, presença de algas, metais pesados e outros fatores.</p></div>
+    <div class="card"><h3>Turva ou cristalina</h3><p>Água turva passa por processos maiores. A cristalina só precisa de filtragem e desinfecção.</p></div>
+    <div class="card"><h3>Em lugar alto</h3><p>A gravidade leva a água até as casas e reduz a energia gasta com bombeamento.</p></div>
+  </div>
+</section>
+
+<section class="slide">
+  <span class="quem">Parte 2 · Maria</span>
+  <h2>Por dentro da ETA</h2>
+    <div class="fluxo">
+    <div class="card frag"><svg class="ico" viewBox="0 0 64 64"><rect x="8" y="6" width="52" height="52" rx="9" fill="url(#vidroG)" stroke="#fff" stroke-width="2"/><g fill="#6b7f8f"><rect x="22" y="10" width="5" height="44" rx="2.5"/><rect x="32" y="10" width="5" height="44" rx="2.5"/><rect x="42" y="10" width="5" height="44" rx="2.5"/><rect x="52" y="10" width="4" height="44" rx="2"/></g><rect x="2" y="30" width="14" height="5" rx="2.5" fill="#7a4b24"/><ellipse cx="9" cy="22" rx="6" ry="3.5" fill="#4caf50"/></svg><h3>Grades</h3><p>Barram galhos, folhas, plásticos e pedras.</p></div>
+    <div class="card frag"><svg class="ico" viewBox="0 0 64 64"><path d="M3 12 22 26H42L61 12V52L42 38H22L3 52Z" fill="url(#aguaG)" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/><path d="M8 32H56" stroke="#fff" stroke-width="2" stroke-dasharray="4 5" opacity=".85" class="flui"/></svg><h3>Calha Parshall</h3><p>Funil que mede a vazão: a altura da água mostra quantos litros por segundo entram. A agitação também ajuda a aplicar o sulfato de alumínio.</p></div>
+    <div class="card frag"><svg class="ico" viewBox="0 0 64 64"><circle cx="32" cy="32" r="27" fill="url(#aguaG)" stroke="#fff" stroke-width="2.5"/><g class="gira"><rect x="9" y="29" width="46" height="6" rx="3" fill="#5d7585"/><rect x="29" y="9" width="6" height="46" rx="3" fill="#5d7585"/></g><circle cx="32" cy="32" r="5" fill="#3d5260"/></svg><h3>Floculadores</h3><p>Pás lentas e fortes juntam os flocos de sujeira sem quebrá-los.</p></div>
+    <div class="card frag"><svg class="ico" viewBox="0 0 64 64"><rect x="6" y="8" width="52" height="50" rx="9" fill="url(#aguaG)" stroke="#fff" stroke-width="2.5"/><g fill="#8a5a2b" class="cai"><circle cx="18" cy="16" r="2.6"/><circle cx="30" cy="13" r="2.6"/><circle cx="42" cy="17" r="2.6"/><circle cx="24" cy="24" r="2.2"/><circle cx="37" cy="25" r="2.2"/></g><path d="M8 50Q32 43 56 50V52Q56 57 51 57H13Q8 57 8 52Z" fill="#8a5a2b"/></svg><h3>Decantadores</h3><p>A água descansa e a sujeira vai ao fundo. A velocidade segue a lei de Stokes.</p></div>
+    <div class="card frag"><svg class="ico" viewBox="0 0 64 64"><rect x="10" y="5" width="44" height="54" rx="9" fill="url(#vidroG)" stroke="#fff" stroke-width="2.5"/><rect x="14" y="9" width="36" height="15" rx="3" fill="url(#aguaG)"/><rect x="14" y="26" width="36" height="10" fill="#2e3b45"/><rect x="14" y="37" width="36" height="10" fill="#ead594"/><rect x="14" y="48" width="36" height="7" rx="2" fill="#9aa3ab"/></svg><h3>Filtros</h3><p>Areia, antracito ou ultrafiltração, lavados em fluxo contrário com ar comprimido e água.</p></div>
+  </div>
+</section>
+
+<section class="slide">
+  <span class="quem">Parte 2 · Maria</span>
+  <h2>E a sujeira que sai da ETA?</h2>
+  <div class="dupla">
+    <div>
+      <p class="lead" style="font-size:24px">O lodo dos decantadores e a água de lavagem dos filtros também precisam de destino. Na estação, o ideal é tratá-los antes de qualquer descarte.</p>
+      <div class="vidro" style="margin-top:20px"><h3>Na prática</h3><p>Muitas ETAs ainda lançam esses resíduos no rio mais próximo, o que prejudica a vida aquática.</p></div>
+    </div>
+    <div class="pilha">
+      <div class="vidro linha"><span class="orb">1</span><div><h3>Equalização</h3><p>Reúne e regula a vazão dos resíduos.</p></div></div>
+      <div class="vidro linha"><span class="orb">2</span><div><h3>Adensamento</h3><p>Tira o máximo de água do lodo.</p></div></div>
+      <div class="vidro linha"><span class="orb">3</span><div><h3>Desaguamento</h3><p>Forma uma torta de lodo mais seca.</p></div></div>
+      <div class="vidro linha"><span class="orb verde">4</span><div><h3>Destino final</h3><p>Aterro sanitário ou reaproveitamento. A água clarificada pode voltar ao início do tratamento.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="slide">
+  <span class="quem">Parte 2 · Maria</span>
+  <h2>Da estação até a torneira</h2>
+  <div class="fluxo" style="margin-top:20px">
+    <div class="card"><h3>Cloração</h3><p>O cloro mata os microrganismos que sobraram.</p></div>
+    <div class="card"><h3>Reservatório</h3><p>Fica na própria ETA ou em pontos altos da cidade. Tem papel estratégico no abastecimento.</p></div>
+    <div class="card"><h3>Tubulações</h3><p>Levam a água tratada até residências, hospitais e indústrias.</p></div>
+  </div>
+</section>
+
+<section class="slide" data-tank>
+  <span class="quem">Parte 3 · Pedro</span>
+  <h2>Sete etapas até a água chegar à população</h2>
+  <div class="dupla" style="grid-template-columns:1fr 280px;gap:40px">
+    <div class="pilha" style="grid-template-columns:1fr 1fr;gap:12px">
+      <div class="vidro linha mini passo frag"><span class="orb">1</span><h3>Coagulação</h3></div>
+      <div class="vidro linha mini passo frag"><span class="orb">2</span><h3>Floculação</h3></div>
+      <div class="vidro linha mini passo frag"><span class="orb">3</span><h3>Decantação</h3></div>
+      <div class="vidro linha mini passo frag"><span class="orb">4</span><h3>Filtragem</h3></div>
+      <div class="vidro linha mini passo frag"><span class="orb verde">5</span><h3>Desinfecção</h3></div>
+      <div class="vidro linha mini passo frag"><span class="orb verde">6</span><h3>Fluoretação</h3></div>
+      <div class="vidro linha mini passo frag"><span class="orb roxo">7</span><h3>Correção do pH</h3></div>
+      <p class="lead frag" style="font-size:20px;grid-column:1/-1">As quatro primeiras tiram a sujeira. As três últimas cuidam da saúde e da qualidade da água.</p>
+    </div>
+    <div class="tanqueBox"><div class="tanque"><div class="agua">
+      <i class="sujo" style="left:12%;top:18%"></i><i class="sujo" style="left:60%;top:10%;width:16px;height:16px"></i><i class="sujo" style="left:35%;top:40%"></i><i class="sujo" style="left:72%;top:52%;width:9px;height:9px"></i><i class="sujo" style="left:20%;top:68%;width:15px;height:15px"></i><i class="sujo" style="left:52%;top:75%"></i>
+    </div></div><p class="tq">Água bruta</p></div>
+  </div>
+</section>
+
+<section class="slide">
+  <span class="quem">Parte 3 · Pedro</span>
+  <h2>Tirando a sujeira</h2>
+  <div class="grid" style="--n:4">
+    <div class="card"><h3>Coagulação</h3><p>Primeira etapa da purificação. O sulfato de alumínio aglomera as partículas sólidas.</p><span class="chip q">sulfato de alumínio</span></div>
+    <div class="card"><h3>Floculação</h3><p>A água é movimentada para os aglomerados formarem pedaços ainda maiores.</p></div>
+    <div class="card"><h3>Decantação</h3><p>Sem movimento, a sujeira se acumula no fundo do tanque.</p></div>
+    <div class="card"><h3>Filtragem</h3><p>A água atravessa camadas de antracito, pedras e areia. Os resíduos menores ficam retidos.</p></div>
+  </div>
+</section>
+
+<section class="slide">
+  <span class="quem">Parte 3 · Pedro</span>
+  <h2>Cuidando da saúde</h2>
+  <div class="grid" style="--n:3">
+    <div class="card"><h3>Desinfecção</h3><p>Elimina vírus e bactérias que não aparecem a olho nu. Sobra um pouco de cloro na água, de 0,2 a 5 mg/L, para protegê-la até a torneira.</p><span class="chip q">cloro</span></div>
+    <div class="card"><h3>Fluoretação</h3><p>Ajuda a prevenir cáries. É obrigatória por lei (6.050/1974) onde há ETA. O teor ideal é cerca de 0,7 mg/L, e o máximo permitido é 1,5 mg/L.</p><span class="chip q">flúor</span></div>
+    <div class="card"><h3>Correção do pH</h3><p>A faixa permitida vai de 6,0 a 9,0. Água ácida corrói tubulações e equipamentos, então o pH é ajustado no final.</p><span class="chip q">carbonato de sódio</span></div>
+  </div>
+</section>
+
+<section class="slide">
+  <span class="quem">Parte 4 · Kevin</span>
+  <h2>Doenças de veiculação hídrica</h2>
+  <p class="lead" style="font-size:24px">Doenças que se proliferam em meio aquático quando a água está contaminada.</p>
+  <div>
+    <span class="chip" style="font-size:24px;padding:8px 22px">Cólera</span><span class="chip" style="font-size:24px;padding:8px 22px">Hepatite A</span><span class="chip" style="font-size:24px;padding:8px 22px">Giardíase</span><span class="chip" style="font-size:24px;padding:8px 22px">Diarreias agudas</span><span class="chip" style="font-size:24px;padding:8px 22px">Leptospirose</span>
+  </div>
+  <div class="vidro" style="margin-top:8px"><h3>Como o tratamento previne</h3><p>A filtração reúne as etapas anteriores. Depois vem a desinfecção com cloro, que elimina protozoários, bactérias e vírus que restaram.</p></div>
+</section>
+
+<section class="slide">
+  <span class="quem">Parte 4 · Kevin</span>
+  <h2>Desafios do tratamento</h2>
+  <div class="grid" style="--n:2;gap:18px">
+    <div class="card frag"><h3>Contaminantes emergentes</h3><p>Microplásticos, restos de remédios, agrotóxicos e produtos de limpeza. As estações não foram projetadas para moléculas tão pequenas.</p></div>
+    <div class="card frag"><h3>Eutrofização</h3><p>O excesso de esgoto faz as algas se multiplicarem, consumirem o oxigênio da água e liberarem toxinas.</p></div>
+    <div class="card frag"><h3>Esgoto e água tratada</h3><p>Quanto menos esgoto é tratado, mais suja a água chega à estação. O custo sobe e o risco também.</p></div>
+    <div class="card frag"><h3>Desperdício</h3><p>Vazamentos escondidos em tubulações velhas e ligações clandestinas, os "gatos". No Brasil, 39,5% da água tratada se perde antes de chegar às torneiras (2024).</p></div>
+  </div>
+</section>
+
+<section class="slide">
+  <h2>Teste rápido</h2>
+  <p class="lead" style="font-size:22px">Antes do jogo, quem sabe? Clique na resposta.</p>
+  <div class="grid quiz" style="--n:3">
+    <div class="card"><h3>Qual etapa elimina bactérias e vírus?</h3><button class="opc">Decantação</button><button class="opc" data-ok>Desinfecção</button><button class="opc">Floculação</button></div>
+    <div class="card"><h3>Para que serve a calha Parshall?</h3><button class="opc" data-ok>Medir a vazão da água</button><button class="opc">Eliminar o cheiro</button><button class="opc">Filtrar a areia</button></div>
+    <div class="card"><h3>Qual faixa de pH a água tratada deve ter?</h3><button class="opc">4,0 a 6,0</button><button class="opc" data-ok>6,0 a 9,0</button><button class="opc">9,0 a 12,0</button></div>
+  </div>
+</section>
+
+<section class="slide">
+  <span class="quem">Parte 5 · Lucas</span>
+  <h2>AguaQuest: aprender jogando</h2>
+  <div class="dupla">
+    <div>
+      <p class="lead" style="font-size:24px">Resíduos caem do alto da tela e o jogador troca a cesta entre três etapas do tratamento. Cada tipo de sujeira só é retido na etapa certa.</p>
+      <p style="margin-top:14px">Acertar dá pontos e combo. Errar ou deixar cair reduz a qualidade da água, e a explicação do erro aparece na hora.</p>
+    </div>
+    <div class="vidro"><table>
+      <tr><td>Gradeamento</td><td><canvas class="mini" data-s="garrafa lata galho"></canvas></td></tr>
+      <tr><td>Decantação e filtro</td><td><canvas class="mini" data-s="barro pedra"></canvas></td></tr>
+      <tr><td>Cloração</td><td><canvas class="mini" data-s="bacteria virus"></canvas></td></tr>
+    </table></div>
+  </div>
+</section>
+
+<section class="slide">
+  <span class="quem">Parte 5 · Lucas</span>
+  <h2>AquaRun: a gota na tubulação</h2>
+  <div class="dupla">
+    <div>
+      <p class="lead" style="font-size:24px">O jogador controla uma gota e desvia dos poluentes. Quanto mais tempo sobrevive, mais pontos, e a velocidade aumenta aos poucos.</p>
+      <p style="margin-top:14px">Ao bater, o jogo mostra o que causou a batida e explica de onde vem aquele poluente.</p>
+    </div>
+    <div class="pilha">
+      <div class="vidro"><h3>No chão: pule</h3><canvas class="mini" data-s="barril lata garrafa"></canvas></div>
+      <div class="vidro"><h3>No alto: abaixe</h3><canvas class="mini" data-s="bacteria quimico"></canvas></div>
+    </div>
+  </div>
+</section>
+
+<section class="slide">
+  <span class="quem">Parte 5 · Lucas</span>
+  <h2>Por dentro do jogo</h2>
+  <div class="fluxo" style="margin-top:10px">
+    <div class="card"><h3>Navegador</h3><p>HTML, CSS e JavaScript. Os gráficos usam Canvas e os sprites são desenhados em código.</p></div>
+    <div class="card"><h3>API em PHP</h3><p>Valida os dados e grava ou devolve o ranking.</p></div>
+    <div class="card"><h3>MySQL</h3><p>Guarda nome, curso, jogo, pontos e data. Cada jogo tem seu Top 10.</p></div>
+  </div>
+  <div class="vidro"><p><b>Ambiente:</b> Laragon (Apache, PHP e MySQL). <b>Visual:</b> Frutiger Aero, com céu, bolhas e vidro brilhante, que lembra água e natureza. <b>Segurança:</b> consultas preparadas e dados validados. Como a pontuação é calculada no navegador, ela poderia ser falsificada; numa versão real, o servidor calcularia.</p></div>
+</section>
+
+<section class="slide">
+  <h2>Fontes consultadas</h2>
+  <ol class="fontes">
+    <li>Lei nº 6.050/1974 e Decreto nº 76.872/1975, sobre a fluoretação da água (planalto.gov.br).</li>
+    <li>Trata Brasil e GO Associados, com dados do SINISA 2024: perdas de água e acesso ao abastecimento (tratabrasil.org.br).</li>
+    <li>Lei nº 14.026/2020, Marco Legal do Saneamento: metas de universalização até 2033.</li>
+    <li>Águas do Rio. Relatórios da qualidade da água: manancial e captação (aguasdorio.com.br).</li>
+    <li>UFPR, TH028 Saneamento Ambiental I: captação de água superficial (docs.ufpr.br).</li>
+    <li>USP, Saneamento Ambiental: abastecimento humano, 2020 (edisciplinas.usp.br).</li>
+    <li>Portaria GM/MS nº 888/2021, conforme os boletins da ETA da UERJ, 2024: pH de 6,0 a 9,0 e cloro residual livre de 0,2 a 5 mg/L (fat.uerj.br).</li>
+    <li>Unicamp, resumo de congresso sobre as águas de Limeira: pH e corrosão (prp.unicamp.br).</li>
+    <li>Boletim BIAL (SES-SP) e Ciência &amp; Saúde Coletiva, 2020: teor de flúor de 0,7 mg/L e limite de 1,5 mg/L.</li>
+    <li>Sabogal-Paz (USP): tecnologias de tratamento e disposição de resíduos de ETA (repositorio.usp.br).</li>
+    <li>Moreira Filho (Revista Fumec): tratamento de rejeitos de ETA e destino do lodo (revista.fumec.br).</li>
+  </ol>
+</section>
+
+<section class="slide centro">
+  <div class="palco mini"><i class="onda"></i><i class="onda"></i>
+  <svg class="gota" viewBox="0 0 200 260" aria-hidden="true"><defs><radialGradient id="g2" cx=".35" cy=".4" r=".8"><stop offset="0" stop-color="#d9f6ff"/><stop offset=".45" stop-color="#52b9ee"/><stop offset="1" stop-color="#1565b8"/></radialGradient></defs><path d="M100 8C100 8 22 112 22 168a78 78 0 0 0 156 0C178 112 100 8 100 8Z" fill="url(#g2)" stroke="#fff" stroke-width="5"/><ellipse cx="68" cy="156" rx="14" ry="38" fill="#fff" opacity=".7" transform="rotate(14 68 156)"/></svg></div>
+  <h1>Obrigado!</h1>
+  <p class="lead">Cada gota conta. Agora é a vez de vocês jogarem.</p>
+  <div class="acoes"><a class="btn" href="../index.html" target="_blank">Jogar AguaQuest</a><a class="btn roxo" href="../aquarun.html" target="_blank">Jogar AquaRun</a></div>
+</section>
+
+</div>
+<div id="musica" role="dialog" aria-label="Música de fundo">
+  <h3>Música de fundo</h3>
+  <select id="fonte" aria-label="Fonte da música"><option value="aero">Tema Aero (gerado no navegador)</option><option value="arquivo">Arquivo de áudio do computador</option><option value="link">Link de um áudio (.mp3)</option></select>
+  <label id="boxArq" hidden><input type="file" id="arq" accept="audio/*"> <small id="nomeArq"></small></label>
+  <input id="url" type="url" placeholder="https://.../musica.mp3" hidden>
+  <div class="lin"><button class="btn" id="tocar">Tocar</button><input id="vol" type="range" min="0" max="1" step=".05" value=".5" aria-label="Volume"></div>
+  <small id="musMsg">Atalho: M liga e desliga.</small>
+</div>
+<div id="visao" hidden></div>
+<div id="hud"><button id="mus" aria-label="Música de fundo" title="Música de fundo (M)">&#9835;</button><button id="ant" aria-label="Anterior">&#8249;</button><span id="num"></span><button id="prox" aria-label="Próximo">&#8250;</button><button id="vis" aria-label="Visão geral" title="Visão geral (O)">&#9638;</button></div>
+<script src="sprites.js"></script>
+<script src="slides.js"></script>
+<script src="musica.js"></script>
+</body>
+</html>
